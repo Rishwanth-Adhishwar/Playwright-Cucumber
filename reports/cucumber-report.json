@@ -1,0 +1,233 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-to-automation-exercise;valid-login",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Valid login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1126703299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is on the automation exercise home page",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2574967999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "user clicks on the Signup or Login link",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 842750000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user enters the email as \"funofbun@gmail.com\"",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 60437400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "user enters the password as \"funofbun\"",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21291000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "user clicks on the login button",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 932425099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "user should be logged in successfully",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 37357200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 327798300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-to-automation-exercise;invalid-login",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Invalid login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 454962499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is on the automation exercise home page",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1710212800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "user clicks on the Signup or Login link",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 972930200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "user enters the email as \"funofbu@gmail.com\"",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 67273199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "user enters the password as \"funofbun\"",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19734599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "user clicks on the login button",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 379399400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "user should see an invalid login error",
+            "match": {
+              "location": "src\\test\\steps\\loginstep.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32797399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 296461199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 14
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-to-automation-exercise",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login to Automation Exercise",
+    "tags": [],
+    "uri": "src\\test\\features\\login.feature"
+  }
+]
